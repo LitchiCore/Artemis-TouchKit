@@ -82,7 +82,7 @@ android {
 
             resValue "string",
                     "obtainium_app_url",
-                    "https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.litchicore.artemis.touchkit.noir%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLitchiCore%2Fmoonlight-android%22%2C%22author%22%3A%22LitchiCore%22%2C%22name%22%3A%22Artemis%20TouchKit%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22nonRoot_game-arm64-v8a-release%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22v(.%2B)%5C%22%7D%22%7D"
+                    "https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.litchicore.artemis.touchkit.noir%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FLitchiCore%2FArtemis-TouchKit%22%2C%22author%22%3A%22LitchiCore%22%2C%22name%22%3A%22Artemis%20TouchKit%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22nonRoot_game-arm64-v8a-release%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%241%5C%22%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22v(.%2B)%5C%22%7D%22%7D"
 
             applicationId "com.litchicore.artemis.touchkit"
             dimension "root"

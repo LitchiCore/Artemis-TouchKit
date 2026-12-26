@@ -1,6 +1,6 @@
 # Artemis TouchKit 发布手册
 
-本文档用于维护 `LitchiCore/moonlight-android` 的 TouchKit 发行版。目标是让每个公开 APK
+本文档用于维护 `LitchiCore/Artemis-TouchKit` 的 TouchKit 发行版。目标是让每个公开 APK
 都能追溯到明确提交、使用同一签名连续升级，并且不会覆盖原版 Artemis。
 
 ## 当前发行身份
@@ -130,8 +130,8 @@ Release 页面必须写出完整 SHA-256。下载者可以据此确认文件没�
 1. 确认发布提交已经推送，测试结果和实机验收记录完整；
 2. 在生成 APK 的同一提交上创建版本标签；
 3. 新建 GitHub Release 并勾选 **Set as a pre-release**；
-4. 上传 arm64 Release APK；
-5. 写明版本、提交、SHA-256、主要功能、已知限制和布局迁移方法；
+4. 上传 arm64 Release APK，同时在下载位置提供该版本的完整对应源码，包括固定提交的子模块、构建脚本和 `LICENSE.txt`。用干净检出验证可构建，源码包不含本地签名材料。GitHub 自动生成的源码压缩包缺少子模块内容；
+5. 写明对应源码的免费下载链接、版本、提交、SHA-256、主要功能、已知限制和布局迁移方法；
 6. 确认远端标签、分支和 Release 资产对应同一提交，并复核 GitHub 显示的资产摘要。
 
 不要把本地 Debug APK改名后上传。文件名中的 `release`、应用内版本、Git 标签和 Release
@@ -139,7 +139,7 @@ Release 页面必须写出完整 SHA-256。下载者可以据此确认文件没�
 
 ## Obtainium 更新
 
-应用内 Obtainium 链接指向 `LitchiCore/moonlight-android`，并只匹配 arm64 Release APK。
+应用内 Obtainium 链接指向 `LitchiCore/Artemis-TouchKit`，并只匹配 arm64 Release APK。
 因此公开资源应保持文件名：
 
 ```text
